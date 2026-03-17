@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Vehicle Management System</h1>
+        
+        <!-- Insert Vehicle Form -->
+        <div class="card">
+            <h2>Add New Vehicle</h2>
+            <form id="insertForm">
+                <div class="form-group">
+                    <label>Name:</label>
+                    <input type="text" id="insertName" required>
+                </div>
+                <div class="form-group">
+                    <label>Description:</label>
+                    <input type="text" id="insertDescription" required>
+                </div>
+                <div class="form-group">
+                    <label>Date:</label>
+                    <input type="date" id="insertDate" required>
+                </div>
+                <div class="form-group">
+                    <label>Status:</label>
+                    <select id="insertStatus" required>
+                        <option value="Available">Available</option>
+                        <option value="In Use">In Use</option>
+                        <option value="Maintenance">Maintenance</option>
+                        <option value="Inactive">Inactive</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Add Vehicle</button>
+            </form>
+        </div>
+
+        <!-- Update Vehicle Form -->
+        <div class="card">
+            <h2>Update Vehicle</h2>
+            <form id="updateForm">
+                <div class="form-group">
+                    <label>Vehicle ID:</label>
+                    <input type="number" id="updateId" required>
+                </div>
+                <div class="form-group">
+                    <label>New Name:</label>
+                    <input type="text" id="updateName" required>
+                </div>
+                <div class="form-group">
+                    <label>New Status:</label>
+                    <select id="updateStatus" required>
+                        <option value="Available">Available</option>
+                        <option value="In Use">In Use</option>
+                        <option value="Maintenance">Maintenance</option>
+                        <option value="Inactive">Inactive</option>
+                        <option value="Active">Active</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-success">Update Vehicle</button>
+            </form>
+        </div>
+
+        <!-- View All Vehicles -->
+        <div class="card">
+            <h2>All Vehicles</h2>
+            <button onclick="loadVehicles()" class="btn btn-info">Refresh List</button>
+            <div id="vehicleList"></div>
+        </div>
+
+        <!-- Message Display -->
+        <div id="message"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
